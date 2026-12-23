@@ -10,7 +10,7 @@ I'm PhD in molecular biology and bioinformatics and I am currently working as da
 🔬 **Molecular biology**
 
 ## About me
-**Research interests**: biotechnology 🧬, personalized medicine 💊, plant science 🌱.
+**Research interests**: biotechnology 🧬, precision medicine 💊, plant science 🌱.
 
 **Education**: BS in Biotechnology, MS in Genetics and Evolution.
 
